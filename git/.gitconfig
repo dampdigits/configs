@@ -5,6 +5,11 @@
 ; Load geekygiganerd config
 [includeIf "gitdir:~/projects/geekygiganerd/"]
 	path = ~/.config/.gitconfig-geekygiganerd
+
+; Load geekygiganerd config
+[includeIf "gitdir:~/projects/orbind/"]
+	path = ~/.config/.gitconfig-orbind
+
 [user]
 	name = dampdigits
 	email = dampdigits@gmail.com

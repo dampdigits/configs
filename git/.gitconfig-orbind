@@ -1,0 +1,7 @@
+[user]
+	name = dev.orbind
+	email = dev.orbind@gmail.com
+[color]
+	ui = auto
+[init]
+	defaultBranch = main

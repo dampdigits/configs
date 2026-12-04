@@ -21,7 +21,7 @@ return {
   	opts = {
   		ensure_installed = {
   			"vim", "lua", "vimdoc",
-        "html", "css"
+        "html", "css", "python",
   		},
   	},
   },
@@ -33,8 +33,8 @@ return {
     config = function()
       local auto_dark_mode = require("auto-dark-mode")
 
-      local light_theme = "github_light"
-      local dark_theme = "github_dark"
+      local light_theme = "ayu_light"
+      local dark_theme = "ayu_dark"
 
       auto_dark_mode.setup({
         update_interval = 1000,

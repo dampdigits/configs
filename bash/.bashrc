@@ -60,3 +60,7 @@ esac
 
 # Author: dampdigits <dampdigits@gmail.com>
 
+
+# Added by flyctl installer
+export FLYCTL_INSTALL="/home/dampdigits/.fly"
+export PATH="$FLYCTL_INSTALL/bin:$PATH"
