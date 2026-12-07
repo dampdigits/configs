@@ -38,7 +38,7 @@ fi
 #########################################################################################################
 
 ## Environment variables ##
-export CDPATH=:$HOME/projects/dampdigits/
+export CDPATH=:$HOME/Projects/dampdigits/
 export PATH="/usr/local/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 
@@ -49,18 +49,18 @@ eval "$(starship init bash)"
 
 #########################################################################################################
 
-# pnpm
-export PNPM_HOME="/home/dampdigits/.local/share/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
-esac
-# pnpm end
+# # pnpm
+# export PNPM_HOME="/home/dampdigits/.local/share/pnpm"
+# case ":$PATH:" in
+#   *":$PNPM_HOME:"*) ;;
+#   *) export PATH="$PNPM_HOME:$PATH" ;;
+# esac
+# # pnpm end
+
+
+# # Added by flyctl installer
+# export FLYCTL_INSTALL="/home/dampdigits/.fly"
+# export PATH="$FLYCTL_INSTALL/bin:$PATH"
 
 
 # Author: dampdigits <dampdigits@gmail.com>
-
-
-# Added by flyctl installer
-export FLYCTL_INSTALL="/home/dampdigits/.fly"
-export PATH="$FLYCTL_INSTALL/bin:$PATH"

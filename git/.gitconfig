@@ -1,21 +1,21 @@
 ; Load dampdigits config
-[includeIf "gitdir:~/projects/dampdigits/"]
+[includeIf "gitdir:~/Projects/dampdigits/"]
 	path = ~/.config/.gitconfig-dampdigits
 
 ; Load geekygiganerd config
-[includeIf "gitdir:~/projects/geekygiganerd/"]
+[includeIf "gitdir:~/Projects/geekygiganerd/"]
 	path = ~/.config/.gitconfig-geekygiganerd
 
 ; Load geekygiganerd config
-[includeIf "gitdir:~/projects/orbind/"]
+[includeIf "gitdir:~/Projects/orbind/"]
 	path = ~/.config/.gitconfig-orbind
 
 [user]
-	name = dampdigits
-	email = dampdigits@gmail.com
+	name = Sk Sameer Salam
+	email = sksameersalam@gmail.com
 [init]
 	defaultBranch = main
 [core]
 	editor = vim
 [safe]
-	directory = /home/dampdigits/projects/dampdigits/configs
+	directory = /home/dampdigits/Projects/dampdigits/configs
