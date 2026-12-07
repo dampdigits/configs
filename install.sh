@@ -61,6 +61,7 @@ done
 ln -sf "$DOTFILES_DIR/git/.gitconfig" "$HOME/.gitconfig"
 ln -sf "$DOTFILES_DIR/git/.gitconfig-dampdigits" "$HOME/.gitconfig-dampdigits"
 ln -sf "$DOTFILES_DIR/git/.gitconfig-geekygiganerd" "$HOME/.gitconfig-geekygiganerd"
+ln -sf "$DOTFILES_DIR/git/.gitconfig-orbind" "$HOME/.gitconfig-orbind"
 
 ###################################################################################################
 
