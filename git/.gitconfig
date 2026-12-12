@@ -1,3 +1,7 @@
+[user]
+	name = Sk Sameer Salam
+	email = sksameersalam@gmail.com
+
 ; Load dampdigits config
 [includeIf "gitdir:~/Projects/dampdigits/"]
 	path = ~/.config/.gitconfig-dampdigits
@@ -10,9 +14,6 @@
 [includeIf "gitdir:~/Projects/orbind/"]
 	path = ~/.config/.gitconfig-orbind
 
-[user]
-	name = Sk Sameer Salam
-	email = sksameersalam@gmail.com
 [init]
 	defaultBranch = main
 [core]
