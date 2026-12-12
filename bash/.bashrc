@@ -38,7 +38,7 @@ fi
 #########################################################################################################
 
 ## Environment variables ##
-export CDPATH=:$HOME/Projects/dampdigits/
+export CDPATH=:$HOME/Projects/dampdigits/:$HOME/Projects/geekygiganerd/:$HOME/Projects/orbind/
 export PATH="/usr/local/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 
@@ -50,17 +50,26 @@ eval "$(starship init bash)"
 #########################################################################################################
 
 # # pnpm
-# export PNPM_HOME="/home/dampdigits/.local/share/pnpm"
+# export PNPM_HOME="$HOME/.local/share/pnpm"
+
 # case ":$PATH:" in
-#   *":$PNPM_HOME:"*) ;;
-#   *) export PATH="$PNPM_HOME:$PATH" ;;
+#     *":$PNPM_HOME:"*) ;;
+#     *) export PATH="$PNPM_HOME:$PATH" ;;
 # esac
 # # pnpm end
 
+#########################################################################################################
 
 # # Added by flyctl installer
-# export FLYCTL_INSTALL="/home/dampdigits/.fly"
+# export FLYCTL_INSTALL="$HOME/.fly"
 # export PATH="$FLYCTL_INSTALL/bin:$PATH"
+
+#########################################################################################################
+
+# Load bash-completion
+if [[ -r /usr/share/bash-completion/bash_completion ]]; then
+    source /usr/share/bash-completion/bash_completion
+fi
 
 
 # Author: dampdigits <dampdigits@gmail.com>
